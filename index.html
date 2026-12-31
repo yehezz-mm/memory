@@ -474,9 +474,9 @@ body.opened #stage{display:flex}
 
     <div class="card">
       <h3><svg class="icon" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg> the words</h3>
-      <div class="field"><label>the letter</label><textarea id="taLetter" rows="9"></textarea><div class="note">leave an empty line between paragraphs — the book will split them across pages for you.</div></div>
+      <div class="field"><label>the letter</label><textarea id="taLetter" rows="9"></textarea><div class="note">leave an empty line between paragraphs the book will split them across pages for you.</div></div>
       <div class="field"><label>thank-you page (one line each)</label><textarea id="taThanks" rows="5"></textarea></div>
-      <div class="field"><label>i'm-sorry page (one line each)</label><textarea id="taSorry" rows="5"></textarea></div>
+      <div class="field"><label>i'm sorry page (one line each)</label><textarea id="taSorry" rows="5"></textarea></div>
     </div>
 
     <div class="card">
@@ -493,7 +493,7 @@ body.opened #stage{display:flex}
 
     <div class="card">
       <h3><svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg> keep &amp; share</h3>
-      <div class="field"><div class="note">every browser keeps its own storage (opera's photos are invisible to chrome, and vice versa). to move the book between browsers or devices, either turn on <b>auto-save</b> below — or use "export single file" and open that file wherever you want.</div></div>
+      <div class="field"><div class="note">every browser keeps its own storage (opera's photos are invisible to chrome, and vice versa). to move the book between browsers or devices, either turn on <b>auto save</b> below or use "export single file" and open that file wherever you want.</div></div>
       <div class="field"><div class="note" id="saveStatus"></div></div>
       <div class="row" style="margin-bottom:10px">
         <button class="btn pri" id="btnAutoSave"><svg class="icon" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><path d="M17 21v-8H7v8M7 3v5h8"></path></svg> turn on auto-save</button>
@@ -594,7 +594,7 @@ So here's to this year, every messy and beautiful page of it. I hope, when you c
 
 Happy almost-new-year, my love.`,
   thanks:`for every laugh that hurt my stomach
-for every call about nothing at 1 a.m.
+for every call about nothing.
 for every plan you didn't give up on
 for staying, even on the hard days
 for {N} memories, and every one still to come`,
@@ -827,7 +827,7 @@ function pageHTML(pg,idx){
       <div class="page pg-end">
         <div class="frame"></div>
         <h2>to be continued…</h2>
-        <div class="sub">this book isn't finished — neither are we. here's to the next year, and every one after it.</div>
+        <div class="sub">this book isn't finished neither are we. here's to the next year, and every one after it.</div>
         <div class="cd" id="cdWrap">
           <div class="cell"><div class="num" id="cdD">–</div><div class="lab">days</div></div>
           <div class="cell"><div class="num" id="cdH">–</div><div class="lab">hours</div></div>
@@ -1146,7 +1146,7 @@ function refreshMusicInfo(){
   const up='<svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>';
   if(S.musicRec){
     const mb=(S.musicRec.blob.size/1048576).toFixed(1);
-    $('#musicInfo').innerHTML=`current song: <b>${esc(S.musicRec.name||'audio file')}</b> · ${mb} MB ♪ — swap it any time with any audio from your device`;
+    $('#musicInfo').innerHTML=`current song: <b>${esc(S.musicRec.name||'audio file')}</b> · ${mb} MB ♪ swap it any time with any audio from your device`;
     $('#btnAddMusic').innerHTML=up+' replace song';
   }else{
     $('#musicInfo').innerHTML='no song added yet — a soft built-in ambience will play until you add one.';
@@ -1480,8 +1480,8 @@ function updateSaveUI(){
     box.innerHTML='<b style="color:#ff9db8">reconnect '+(esc(FS.name)||'the file')+' to keep auto-saving.</b> browsers ask once per session.';
     if(btn)btn.innerHTML=btnInner('reconnect');
   }else{
-    box.innerHTML='<b>tip:</b> link the book to a file on this device and every photo, edit and the song is saved into it automatically — then open that one file in any browser and it\u2019s all there.';
-    if(btn)btn.innerHTML=btnInner('turn on auto-save');
+    box.innerHTML='<b>tip:</b> link the book to a file on this device and every photo, edit and the song is saved into it automatically then open that one file in any browser and it\u2019s all there.';
+    if(btn)btn.innerHTML=btnInner('turn on auto save');
   }
 }
 const btnInner=t=>'<svg class="icon" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg> '+t;
